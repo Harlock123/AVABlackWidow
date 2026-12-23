@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVABlackWidow's icon: a spider at the centre of its web, a red mark on its back and a shot leaving it, on a
+       night-violet tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing
+       it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="panel" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#2a1640"/>
+      <stop offset="1" stop-color="#0a0612"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the web -->
+  <g clip-path="url(#tile)" fill="none" stroke="#b08aff" stroke-opacity="0.75" stroke-width="3.5">
+    <path d="M128 128 L266.6 185.4 M128 128 L185.4 266.6 M128 128 L70.6 266.6 M128 128 L-10.6 185.4 M128 128 L-10.6 70.6 M128 128 L70.6 -10.6 M128 128 L185.4 -10.6 M128 128 L266.6 70.6"/>
+    <path d="M165.0 143.3 L143.3 165.0 L112.7 165.0 L91.0 143.3 L91.0 112.7 L112.7 91.0 L143.3 91.0 L165.0 112.7 L165.0 143.3 M194.5 155.6 L155.6 194.5 L100.4 194.5 L61.5 155.6 L61.5 100.4 L100.4 61.5 L155.6 61.5 L194.5 100.4 L194.5 155.6 M224.1 167.8 L167.8 224.1 L88.2 224.1 L31.9 167.8 L31.9 88.2 L88.2 31.9 L167.8 31.9 L224.1 88.2 L224.1 167.8"/>
+  </g>
+  <!-- the spider: eight legs, a round body with a red mark, a small head -->
+  <path d="M114 122 L97.0 78.6 L75.0 106.6 M114 130 L83.2 101.6 L61.2 129.6 M114 138 L81.2 132.8 L59.2 160.8 M114 146 L92.1 158.0 L70.1 186.0 M142 122 L159.0 78.6 L181.0 106.6 M142 130 L172.8 101.6 L194.8 129.6 M142 138 L174.8 132.8 L196.8 160.8 M142 146 L163.9 158.0 L185.9 186.0" fill="none" stroke="#e8e0f8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 122 L97.0 78.6 L75.0 106.6 M114 130 L83.2 101.6 L61.2 129.6 M114 138 L81.2 132.8 L59.2 160.8 M114 146 L92.1 158.0 L70.1 186.0 M142 122 L159.0 78.6 L181.0 106.6 M142 130 L172.8 101.6 L194.8 129.6 M142 138 L174.8 132.8 L196.8 160.8 M142 146 L163.9 158.0 L185.9 186.0" fill="none" stroke="#14101c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="104" r="15" fill="#14101c" stroke="#e8e0f8" stroke-width="4"/>
+  <ellipse cx="128" cy="146" rx="28" ry="32" fill="#14101c" stroke="#e8e0f8" stroke-width="4"/>
+  <path d="M118 132 L138 132 L128 146 L138 160 L118 160 L128 146 Z" fill="#ff3a4a"/>
+  <!-- its shot, heading up -->
+  <rect x="124" y="30" width="8" height="26" rx="4" fill="#7af0ff"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#8a6ac0" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
